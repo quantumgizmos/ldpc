@@ -1,4 +1,6 @@
 graft src_python
+graft src_cpp
+graft include
 recursive-include *.pxd
 recursive-include *.pyi
 recursive-include py.typed
